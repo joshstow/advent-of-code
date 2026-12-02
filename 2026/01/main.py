@@ -22,7 +22,7 @@ def part1(ids):
     
     return a * b * c
 
-def part2():
+def part2(ids):
     freq = {}
     for x in ids:
         if x in freq:
@@ -41,5 +41,5 @@ if __name__ == "__main__":
     answer1 = part1(ids)
     print(f"Answer 1: {answer1}")
 
-    answer2 = part2()
+    answer2 = part2(ids)
     print(f"Answer 2: {answer2}")
